@@ -1,0 +1,6 @@
+- react 
+    - this.state = {centerLat:, centerLong:, mapZoom:, viewingFuture=({time: hehe, pushNotifs: true} | NULL) }
+- interface
+    - main map interface
+    - navigation interface
+    - viewing future interface 
